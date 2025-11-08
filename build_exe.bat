@@ -1,0 +1,1 @@
+"C:\Program Files\python\python313\Scripts\pyinstaller.exe" --onefile --noconsole image_slideshow.py
